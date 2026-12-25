@@ -1,0 +1,3 @@
+Example campus handbook (fictional)
+Students may borrow a laptop for 72 hours. Return it to the technology desk with its charger. Renewals are unavailable when another student has reserved the device.
+Study rooms can be booked for two hours per day. The library releases reservations if nobody arrives within 15 minutes.
